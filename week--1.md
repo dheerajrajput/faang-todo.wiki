@@ -2,12 +2,10 @@
 
 ***
 
-## Leet Code
+### Leet Code
 14 problems 
 
-## Algo and DS
-
-### graph algo
+### Algo and DS
 
 1. Topological Sort algorithm
 2. Shortest path algorithm
@@ -15,24 +13,22 @@
 4. Dijkstra’s algorithm
 5. A* algorithm
 
+### DP problems to study 
+
+1. first one take maximum gold
+2. second one find longest substring
+3. substring vs subsequence 
 
 
-3 DP problems to study 
+### English 
 
-first one take maximum gold
-second one find longest substring
-substring vs subsequence 
+* 20 Adjectives with usage
+* 20 Adverbs with usage
+* 20 verbs
 
+### Book
+Finish Java memory management
 
-English 
-
-20 Adjectives with usage
-20 Adverbs with usage
-20 verbs
-
-Tech stack
-Finish Java memory management book...
-
-
-Bonus would be one safari tutorial
+### Add On
+Safari tutorial
 
