@@ -2,17 +2,19 @@
 
 ***
 
+## Leet Code
+14 problems 
 
-14 problems - mark for next week open leet code mark
-10 easy and 4 medium
+## Algo and DS
 
-5 graph algo
-Topological Sort algorithm
-Shortest path algorithm
-Boyer-Moore algorithm
-Dijkstra’s algorithm
-A* algorithm
-find cycle using BFS and DFS 
+### graph algo
+
+1. Topological Sort algorithm
+2. Shortest path algorithm
+3. Boyer-Moore algorithm
+4. Dijkstra’s algorithm
+5. A* algorithm
+
 
 
 3 DP problems to study 
