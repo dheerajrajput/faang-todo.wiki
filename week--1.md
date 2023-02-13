@@ -3,11 +3,11 @@
 ***
 
 ### Leet Code
-14 problems 
+14 problems - 7 problems done
 
 ### Algo and DS
 
-1. Topological Sort algorithm
+1. Topological Sort algorithm - Done
 2. Shortest path algorithm
 3. Boyer-Moore algorithm
 4. Dijkstra’s algorithm
@@ -27,8 +27,10 @@
 * 20 verbs
 
 ### Book
-Finish Java memory management
+Finish Java memory management - Done
 
 ### Add On
 Safari tutorial
+
+
 
