@@ -8,7 +8,7 @@ DP problems - 4 problems
 ### Algo and DS
 
 3. Boyer-Moore algorithm
-4. Dijkstra’s algorithm
+4. A* algorithm
 
 
 ### English 
