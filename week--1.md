@@ -8,7 +8,7 @@
 ### Algo and DS
 
 1. Topological Sort algorithm - Done
-2. Shortest path algorithm
+2. Shortest path algorithm - Done
 3. Boyer-Moore algorithm
 4. Dijkstra’s algorithm
 5. A* algorithm
@@ -32,5 +32,6 @@ Finish Java memory management - Done
 ### Add On
 Safari tutorial
 
+I am not able to complete these task even after 3 weeks. i am reducing the overall work
 
 
