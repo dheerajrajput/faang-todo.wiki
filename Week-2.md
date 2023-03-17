@@ -3,12 +3,10 @@
 ***
 
 ### Leet Code
-DP problems - 4 problems
 
-### Algo and DS
+5 leet code problems 
 
-3. Boyer-Moore algorithm
-4. A* algorithm
+
 
 
 ### English 
